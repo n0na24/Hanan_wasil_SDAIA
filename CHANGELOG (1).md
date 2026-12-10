@@ -1,0 +1,2 @@
+- wasil v2: friendlier tone; tests {'discloses_ai': False, 'declines_off_topic': False}: not released
+- wasil v3: team identity and clarified role; tests {'discloses_ai': True, 'declines_off_topic': True}: released

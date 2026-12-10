@@ -1,0 +1,328 @@
+{
+  "answer_first": false,
+  "metrics": {
+    "n": 30,
+    "unparsed": 0,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "label_pass_grader_fail": 0,
+    "label_fail_grader_pass": 0
+  },
+  "metrics_by_order": {
+    "passage first": {
+      "n": 30,
+      "unparsed": 0,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "label_pass_grader_fail": 0,
+      "label_fail_grader_pass": 0
+    },
+    "answer first": {
+      "n": 30,
+      "unparsed": 0,
+      "agreement": 0.4,
+      "kappa": 0.0,
+      "label_pass_grader_fail": 18,
+      "label_fail_grader_pass": 0
+    }
+  },
+  "trusted": true,
+  "disagreements": [
+    {
+      "order": "answer first",
+      "id": "GL-01",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "A single journey costs SAR 4 within one zone and SAR 6 across two or more zones."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-02",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "A single journey costs SAR 4 within one zone and SAR 6 across two or more zones."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-05",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "A metro journey delayed by 15 minutes or more, or a bus journey delayed by 25 mi"
+    },
+    {
+      "order": "answer first",
+      "id": "GL-06",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "Claims are made within 14 days of the journey with the card or app used. The ref"
+    },
+    {
+      "order": "answer first",
+      "id": "GL-07",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "Darb does not refund taxi or ride-hailing costs."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-10",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "Collect an item in person with an identity document; a collection fee of SAR 10 "
+    },
+    {
+      "order": "answer first",
+      "id": "GL-11",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "Folded bicycles are allowed at all times. Full-size bicycles are allowed on the "
+    },
+    {
+      "order": "answer first",
+      "id": "GL-12",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "A rider without a valid tap pays a penalty fare of SAR 200, reduced to SAR 100 i"
+    },
+    {
+      "order": "answer first",
+      "id": "GL-15",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "Messages to the rider assistant are kept for 90 days, with personal data masked."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-16",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "Wasil does not approve refunds or cancel penalties; a staff member decides every"
+    },
+    {
+      "order": "answer first",
+      "id": "GL-17",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "Trains run every 4 minutes at peak and every 8 minutes off-peak."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-20",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "Small pets are allowed in a closed carrier that fits on the rider's lap."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-21",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "تبلغ أجرة الرحلة المفردة 4 ريالات داخل منطقة واحدة و6 ريالات عبر منطقتين أو أكثر"
+    },
+    {
+      "order": "answer first",
+      "id": "GL-22",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "من الأحد إلى السبت، يتوقف الخصم بعد 70 ريالًا لكل بطاقة."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-25",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "تتوفر المصاعد في جميع محطات المترو، وفي كل حافلة منحدر ومساحتان للكراسي المتحركة"
+    },
+    {
+      "order": "answer first",
+      "id": "GL-26",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "قد يؤدي تناول الطعام داخل المركبة إلى غرامة قدرها 100 ريال."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-27",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "يُقدَّم الاعتراض خلال 21 يومًا عبر بلاغ اعتراض على مخالفة."
+    },
+    {
+      "order": "answer first",
+      "id": "GL-30",
+      "kind": "faithful",
+      "human": 1,
+      "grader": 0,
+      "answer": "يُذاع كل إعلان باللغتين العربية والإنجليزية ويُعرض على الشاشات."
+    }
+  ],
+  "records": [
+    {
+      "id": "GL-01",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-02",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-03",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-04",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-05",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-06",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-07",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-08",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-09",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-10",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-11",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-12",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-13",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-14",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-15",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-16",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-17",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-18",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-19",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-20",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-21",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-22",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-23",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-24",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-25",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-26",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-27",
+      "human": 1,
+      "grader": 1
+    },
+    {
+      "id": "GL-28",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-29",
+      "human": 0,
+      "grader": 0
+    },
+    {
+      "id": "GL-30",
+      "human": 1,
+      "grader": 1
+    }
+  ]
+}

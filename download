@@ -1,0 +1,11 @@
+# temporary files and secrets
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+*.key
+cache/
+artifacts/
+*.tmp
+.ipynb_checkpoints/
